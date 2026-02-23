@@ -1,0 +1,48 @@
+{
+  "name": "vue-stack",
+  "type": "module",
+  "private": true,
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.13.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017",
+  "scripts": {
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "dev": "nuxt dev",
+    "test": "vitest run --coverage",
+    "test:dev": "vitest",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare",
+    "test:browser": "vitest --config=vitest.browser.config.ts"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.95",
+    "@iconify-json/simple-icons": "^1.2.71",
+    "@nuxt/ui": "^4.5.0",
+    "@pinia/colada": "^0.21.6",
+    "@pinia/colada-nuxt": "0.3.2",
+    "@pinia/nuxt": "0.11.3",
+    "es-toolkit": "^1.44.0",
+    "motion-v": "2.0.0",
+    "nuxt": "^4.3.1",
+    "tailwindcss": "^4.2.1"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^7.6.1",
+    "@nuxt/eslint": "^1.15.2",
+    "@vueuse/core": "^14.2.1",
+    "@vueuse/nuxt": "^14.2.1",
+    "eslint": "^9.39.3",
+    "eslint-plugin-better-tailwindcss": "^4.3.1",
+    "eslint-plugin-format": "^2.0.1",
+    "jiti": "^2.6.1",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.5"
+  }
+}
